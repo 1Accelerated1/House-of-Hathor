@@ -1,0 +1,9 @@
+{
+  "query": "\nDELETE e1 FROM email_sequences e1\nINNER JOIN email_sequences e2\nWHERE e1.id > e2.id AND e1.step = e2.step;\n\nDELETE s1 FROM sms_sequences s1\nINNER JOIN sms_sequences s2\nWHERE s1.id > s2.id AND s1.step = s2.step;\n",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway05.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2vj7RdLswCCp1HA.root --database 5ssCbWtVMBSjKaXpxGrVfP --execute \nDELETE e1 FROM email_sequences e1\nINNER JOIN email_sequences e2\nWHERE e1.id > e2.id AND e1.step = e2.step;\n\nDELETE s1 FROM sms_sequences s1\nINNER JOIN sms_sequences s2\nWHERE s1.id > s2.id AND s1.step = s2.step;\n",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 423
+}

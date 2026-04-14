@@ -1,0 +1,9 @@
+{
+  "query": "\nCREATE TABLE IF NOT EXISTS `leads` (\n  `id` int NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  `firstName` varchar(100) NOT NULL,\n  `lastName` varchar(100),\n  `phone` varchar(30) NOT NULL,\n  `email` varchar(320) NOT NULL,\n  `status` enum('new','nurturing','booked','client','lost') NOT NULL DEFAULT 'new',\n  `eventId` int,\n  `tags` json DEFAULT (JSON_ARRAY()),\n  `notes` text,\n  `serviceInterest` varchar(255),\n  `nurtureStartedAt` timestamp NULL,\n  `createdAt` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  `updatedAt` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP\n);\n",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway05.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2vj7RdLswCCp1HA.root --database 5ssCbWtVMBSjKaXpxGrVfP --execute \nCREATE TABLE IF NOT EXISTS `leads` (\n  `id` int NOT NULL AUTO_INCREMENT PRIMARY KEY,\n  `firstName` varchar(100) NOT NULL,\n  `lastName` varchar(100),\n  `phone` varchar(30) NOT NULL,\n  `email` varchar(320) NOT NULL,\n  `status` enum('new','nurturing','booked','client','lost') NOT NULL DEFAULT 'new',\n  `eventId` int,\n  `tags` json DEFAULT (JSON_ARRAY()),\n  `notes` text,\n  `serviceInterest` varchar(255),\n  `nurtureStartedAt` timestamp NULL,\n  `createdAt` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  `updatedAt` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP\n);\n",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 432
+}
